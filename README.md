@@ -1,6 +1,7 @@
 # Mohamed Sherif
 
 **Network Security Engineer** · Saudi Arabia 🇸🇦
+
 Open to Network Security Engineer and SOC Analyst roles.
 
 3+ years of hands-on experience in enterprise hospital networks: FortiGate (HA, SD-WAN, IPsec), Cisco Catalyst switching, and FortiSIEM.
