@@ -1,16 +1,20 @@
-## Hi there 👋
+# Mohamed Sherif
 
-<!--
-**mo-sherif/mo-sherif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Network Security Engineer** · Saudi Arabia 🇸🇦
+Open to Network Security Engineer and SOC Analyst roles.
 
-Here are some ideas to get you started:
+3+ years of hands-on experience in enterprise hospital networks: FortiGate (HA, SD-WAN, IPsec), Cisco Catalyst switching, and FortiSIEM.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- **Security:** FortiGate, FortiSASE, FortiSIEM, FortiClient EMS
+- **Networking:** Cisco Catalyst 9500/9300, LACP, MC-LAG, IPsec VPN
+- **Wireless & Switching:** FortiAP, FortiSwitch, FortiManager
+
+## Certifications
+CCNA (2024) · Fortinet NSE 4 (2023) · CCNP Enterprise Core (training completed)
+
+## Projects
+See my pinned repositories.
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/mohamed-sherif-81351721a)
